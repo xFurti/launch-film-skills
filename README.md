@@ -1,71 +1,80 @@
 <h1 align="center">launch-film-skills</h1>
 
 <p align="center">
-  <b>Your coding agent directs, animates and scores a launch film for your product.</b><br>
-  Everything is code: React for the picture, Python for the sound. No AI-generated footage.
+  <b>You built the product. Your coding agent can make the film.</b><br>
+  It writes the story, draws every frame, moves the camera and plays the music. All in code.
 </p>
 
 <p align="center">
   <a href="./examples/launch.mp4"><img src="./assets/launch.webp" alt="A message becomes six drawings, then stills, then a moving film with sound, then the launch-film-skills logo" width="880"></a>
 </p>
 
-<p align="center"><sub>This film was made with these skills. <b><a href="./examples/launch.mp4">Play it with sound</a></b>: the music only starts when the agent gets to it.</sub></p>
+<p align="center"><sub>No camera, no stock footage, no video generator. This film was made with these skills. <b><a href="./examples/launch.mp4">Watch it with sound.</a></b></sub></p>
 
-## Install
+## Roll it
 
 ```bash
 npx skills add xFurti/launch-film-skills
 ```
 
-Or as a Claude Code plugin:
+Open your project and say:
+
+```text
+Use apple-product-video to make a 12-second launch film for this app.
+Show me the storyboard first.
+```
+
+<details>
+<summary>Prefer a Claude Code plugin?</summary>
 
 ```text
 /plugin marketplace add xFurti/launch-film-skills
 /plugin install launch-film-skills@launch-film-skills
 ```
 
-Then ask for a film:
+</details>
 
-```text
-Use apple-product-video to make a 12-second launch film for my app.
-The repo is in this folder. Show me the storyboard first.
-```
+## What happens next
 
-The agent stops for your approval after the brief, the storyboard and the still frames. Nothing moves until the stills are good.
+<p align="center"><img src="./assets/steps.png" alt="Four steps: an idea, stills, motion, sound" width="880"></p>
 
-## Films made with it
+The agent stops and asks you after the story and after the stills. You are the director. It is a fast crew that does not mind doing the shot again.
 
-Vano and Kairo are invented apps. Every film is in the repository as source, so you can change it and render it again. Click one to play it with sound.
+## Now showing
+
+Two apps that do not exist, six ways to film them. Click a film to hear it.
 
 | | |
 |:---:|:---:|
-| <a href="./examples/vano.mp4"><img src="./assets/vano.webp" alt="Four calendars overlap until one free hour is left, which becomes the logo" width="430"></a><br>**Vano** · the gap is the button, then the logo | <a href="./examples/rhythm.mp4"><img src="./assets/rhythm.webp" alt="Subscriptions drawn as music clips, until the forgotten one is cancelled" width="430"></a><br>**Rhythm** · cancel a subscription, lose its instrument |
-| <a href="./examples/deposit.mp4"><img src="./assets/deposit.webp" alt="An Add money button is pressed and coins fall into the app" width="430"></a><br>**Deposit** · one button, one consequence | <a href="./examples/unlock.mp4"><img src="./assets/unlock.webp" alt="A savings gauge fills up and unlocks a card" width="430"></a><br>**Unlock** · a goal is reached, a card opens |
-| <a href="./examples/trace.mp4"><img src="./assets/trace.webp" alt="An orange button becomes a ball, a brush stroke and then a spending chart" width="430"></a><br>**Trace** · one shape changes job in every shot | <a href="./examples/words.mp4"><img src="./assets/words.webp" alt="Lines of type act out the verbs they say" width="430"></a><br>**Words** · type only, each line does what it says |
+| <a href="./examples/vano.mp4"><img src="./assets/vano.webp" alt="Four calendars overlap until one free hour is left, which becomes the logo" width="430"></a><br>**Vano**<br>Four calendars, one gap. The gap becomes the button, then the logo. | <a href="./examples/rhythm.mp4"><img src="./assets/rhythm.webp" alt="Subscriptions drawn as music clips, until the forgotten one is cancelled" width="430"></a><br>**Rhythm**<br>Every subscription is an instrument. Cancel one and it stops playing. |
+| <a href="./examples/deposit.mp4"><img src="./assets/deposit.webp" alt="An Add money button is pressed and coins fall into the app" width="430"></a><br>**Deposit**<br>One button. One very satisfying consequence. | <a href="./examples/trace.mp4"><img src="./assets/trace.webp" alt="An orange button becomes a ball, a brush stroke and then a spending chart" width="430"></a><br>**Trace**<br>"Where did it go?" One orange dot turns into the answer. |
+| <a href="./examples/unlock.mp4"><img src="./assets/unlock.webp" alt="A savings gauge fills up and unlocks a card" width="430"></a><br>**Unlock**<br>Fill the goal, open the card. | <a href="./examples/words.mp4"><img src="./assets/words.webp" alt="Lines of type act out the verbs they say" width="430"></a><br>**Words**<br>No screens yet? Let the verbs do the acting. |
 
-[How each film is built, and a prompt to start from →](./examples/README.md)
+Every one of them is source code in this repository. [See how each film is built, and steal its prompt →](./examples/README.md)
 
-## What makes the difference
+## House rules
 
-- **An idea before any effect.** The agent has to say what a stranger understands in the first two seconds, and what has changed by the end.
-- **One world, no slides.** Two or three objects live through the whole film. A payment becomes a row in the app, a card becomes the background, then the logo.
-- **One loud thing per frame.** Everything else stays quiet.
-- **Sound with a visible cause.** Every effect is tied to the frame where something happens on screen.
-- **Flat by default.** 3D is for the one or two moments that need weight or light.
-- **Checks on the rendered video.** Scripts measure frozen frames, how much of the picture moves, and the loudness of the mix. They catch mistakes; taste is still your job.
+These are what the agent is held to. They work for humans too.
 
-## The four skills
+1. **No idea, no film.** What does a stranger understand in the first two seconds? What has changed by the end?
+2. **One loud thing per frame.** Everything else keeps quiet.
+3. **Nothing just fades.** The payment becomes a row, the row becomes a card, the card becomes the logo.
+4. **If you hear it, you saw it.** Every sound belongs to something happening on screen.
+5. **3D has to earn its place.** One or two moments, when something needs weight or light.
+6. **Look at the film, not at the code.** Scripts check the rendered video for frozen stretches and measure the mix. Taste is still your job.
 
-| Skill | Use it to |
+## Hire the whole crew, or one person
+
+| Skill | Job |
 |---|---|
-| [`apple-product-video`](./skills/apple-product-video/SKILL.md) | Make a whole film, from brief to final render |
-| [`apple-video-storyboard`](./skills/apple-video-storyboard/SKILL.md) | Get only the plan: brand rules, shots, rhythm, sound brief |
-| [`apple-video-remotion`](./skills/apple-video-remotion/SKILL.md) | Write the motion code for shots you already have |
-| [`apple-video-audit`](./skills/apple-video-audit/SKILL.md) | Review a film or a project and cut what looks cheap |
+| [`apple-product-video`](./skills/apple-product-video/SKILL.md) | The whole crew: from brief to final render |
+| [`apple-video-storyboard`](./skills/apple-video-storyboard/SKILL.md) | The storyboard artist: brand rules, shots, rhythm, sound brief |
+| [`apple-video-remotion`](./skills/apple-video-remotion/SKILL.md) | The animator: motion code for shots you already have |
+| [`apple-video-audit`](./skills/apple-video-audit/SKILL.md) | The honest editor: finds what looks cheap and cuts it |
 
 The first one contains the modules, scripts and sounds. The other three work alone, and use those tools when it is installed too.
 
-## Render an example yourself
+## Take one: render a film yourself
 
 You need Node.js. From a clone of this repository:
 
@@ -95,11 +104,15 @@ This renders the picture. The sound is a separate step, described in [examples](
 
 </details>
 
-## Good to know
+## Before you publish yours
 
 - An agent cannot hear its own mix. It can measure it, so listen before you publish.
 - The phone is drawn in CSS. It holds up at normal sizes, not in extreme close-ups.
 - Remotion is free for individuals and small companies; larger ones need a [Remotion licence](https://www.remotion.dev/docs/license).
+
+## Made one?
+
+Open an issue with the film, the prompt and what you had to fix by hand. The fixes are the useful part: they become the next house rule.
 
 ## Credits
 
