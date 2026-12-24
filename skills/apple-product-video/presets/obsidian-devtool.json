@@ -1,0 +1,32 @@
+{
+  "id": "obsidian-devtool",
+  "name": "Obsidian Kinetic DevTool & Edge Silicon",
+  "bpmRange": [115, 123],
+  "recommendedBpm": 120,
+  "mood": "kinetic",
+  "plates": {
+    "primaryDark": "#000000",
+    "surface": "#0B0F17"
+  },
+  "ink": {
+    "onDark": "#FFFFFF",
+    "mutedAlpha": 0.56
+  },
+  "accent": {
+    "primary": "#2997FF",
+    "highlight": "#66B5FF"
+  },
+  "typography": {
+    "display": "Inter",
+    "displayWeight": 400,
+    "mono": "JetBrains Mono",
+    "tracking": "-0.04em"
+  },
+  "signatureMotifs": [
+    "3D perspective radial viewfinder '+' matrix",
+    "Word-split portal expanding into live CLI command pill",
+    "Connected right-angle routing edge node cascade",
+    "Photorealistic obsidian/cobalt glass silicon render + glowing vertical scanline wipe"
+  ],
+  "openverseQuery": "deep house loop"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "launch-film-skills",
+  "version": "1.0.0",
+  "description": "Direct, build and review product launch films in code: brief, storyboard, stills, motion, sound.",
+  "author": { "name": "xFurti" },
+  "homepage": "https://github.com/xFurti/launch-film-skills",
+  "repository": "https://github.com/xFurti/launch-film-skills",
+  "license": "MIT",
+  "keywords": ["product-video", "launch-video", "remotion", "motion-design", "sound-design"]
+}

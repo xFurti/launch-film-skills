@@ -1,0 +1,50 @@
+{
+ "frames": 342,
+ "beat": 1,
+ "bed_gain": 0.24,
+ "kicks": [76, 142, 220, 280],
+ "bass": [[76, 38, 40], [142, 33, 44], [220, 31, 50], [280, 38, 50]],
+ "plucks": [[76, 62], [109, 66], [142, 57], [175, 61], [220, 62], [280, 69], [280, 74], [308, 78], [308, 81]],
+ "cues": [
+  {"f": 1, "file": "pop", "gain": 0.36, "rate": 1, "max": 0.2, "pan": -0.45, "why": "word \"Add\" steps in"},
+  {"f": 7, "file": "pop", "gain": 0.36, "rate": 1.08, "max": 0.2, "pan": -0.2, "why": "word \"money\" steps in"},
+  {"f": 15, "file": "pop", "gain": 0.36, "rate": 1.16, "max": 0.2, "pan": 0, "why": "word \"in\" steps in"},
+  {"f": 20, "file": "pop", "gain": 0.36, "rate": 1.24, "max": 0.2, "pan": 0.2, "why": "word \"any\" steps in"},
+  {"f": 27, "file": "pop", "gain": 0.36, "rate": 1.42, "max": 0.2, "pan": 0.45, "why": "word \"currency\" steps in"},
+  {"f": 74, "file": "whoosh", "gain": 0.42, "rate": 1.15, "max": 0.5, "pan": 0, "why": "the app shoots up"},
+  {"f": 86, "file": "thud", "gain": 0.4, "rate": 1.1, "max": 0.4, "pan": 0, "why": "the app settles"},
+  {"f": 120, "file": "pop", "gain": 0.22, "rate": 1.5, "max": 0.2, "pan": -0.3, "why": "the button lights up"},
+  {"f": 142, "file": "thud", "gain": 0.75, "rate": 0.8, "max": 0.6, "pan": 0, "why": "cut: the button fills the frame"},
+  {"f": 174, "file": "click", "gain": 0.8, "rate": 0.85, "max": 0.3, "pan": 0, "why": "the button is pressed"},
+  {"f": 184, "file": "latch", "gain": 0.4, "rate": 1.15, "max": 0.3, "pan": 0, "why": "the button springs back"},
+  {"f": 205, "file": "whoosh", "gain": 0.4, "rate": 1, "max": 0.4, "pan": 0, "why": "the button leaves upwards"},
+  {"f": 220, "file": "whoosh", "gain": 0.6, "rate": 0.8, "max": 0.7, "pan": 0, "why": "coins shoot up"},
+  {"f": 220, "file": "thud", "gain": 0.6, "rate": 0.7, "max": 0.6, "pan": 0, "why": "coins shoot up: weight"},
+  {"f": 223, "file": "coin", "gain": 0.2, "rate": 0.8, "max": 0.35, "pan": -0.5, "why": "coins tumble past the lens"},
+  {"f": 228, "file": "coin", "gain": 0.2, "rate": 1.05, "max": 0.35, "pan": 0.5, "why": "coins tumble past the lens"},
+  {"f": 234, "file": "coin", "gain": 0.2, "rate": 0.92, "max": 0.35, "pan": 0, "why": "coins tumble past the lens"},
+  {"f": 268, "file": "coin", "gain": 0.36, "rate": 0.86, "max": 0.6, "pan": 0, "why": "coin 8 drops into the app"},
+  {"f": 269.7, "file": "coin", "gain": 0.36, "rate": 0.9299999999999999, "max": 0.6, "pan": 0.6, "why": "coin 3 drops into the app"},
+  {"f": 271.4, "file": "coin", "gain": 0.36, "rate": 1, "max": 0.6, "pan": -0.4, "why": "coin 1 drops into the app"},
+  {"f": 273.1, "file": "coin", "gain": 0.36, "rate": 1.07, "max": 0.6, "pan": 0.4, "why": "coin 7 drops into the app"},
+  {"f": 274.8, "file": "coin", "gain": 0.36, "rate": 1.1400000000000001, "max": 0.6, "pan": 0.1, "why": "coin 6 drops into the app"},
+  {"f": 276.5, "file": "coin", "gain": 0.36, "rate": 1.21, "max": 0.6, "pan": -0.2, "why": "coin 5 drops into the app"},
+  {"f": 278.2, "file": "coin", "gain": 0.36, "rate": 1.28, "max": 0.6, "pan": 0.3, "why": "coin 2 drops into the app"},
+  {"f": 279.9, "file": "coin", "gain": 0.5, "rate": 0.75, "max": 0.6, "pan": -0.6, "why": "coin 4 drops into the app"},
+  {"f": 280.9, "file": "pop", "gain": 0.3, "rate": 0.7, "max": 0.4, "pan": 0, "why": "ring of light opens"},
+  {"f": 290.9, "file": "pop", "gain": 0.22, "rate": 1.1, "max": 0.2, "pan": 0, "why": "row 1 slides in"},
+  {"f": 296.9, "file": "pop", "gain": 0.22, "rate": 1.1900000000000002, "max": 0.2, "pan": 0, "why": "row 2 slides in"},
+  {"f": 302.9, "file": "pop", "gain": 0.22, "rate": 1.28, "max": 0.2, "pan": 0, "why": "row 3 slides in"},
+  {"f": 307.9, "file": "latch", "gain": 0.42, "rate": 1.2, "max": 0.3, "pan": 0, "why": "the balance stops"},
+  {"f": 308.9, "file": "pop", "gain": 0.22, "rate": 1.37, "max": 0.2, "pan": 0, "why": "row 4 slides in"}
+ ],
+ "ticks": [
+  {"frames": [76, 76.55, 77.05, 77.55, 78.05, 78.5, 79, 79.5, 80.05, 80.65, 81.4, 82.45, 83.8, 85.35, 87.25, 89.65, 93.05, 97.25, 102.7, 116.05], "hz": 1900, "to": 2700, "gain": 0.15, "why": "balance counts up"},
+  {"frames": [260, 263.95, 265.9, 266.9, 267.7, 268.4, 269.05, 269.65, 270.25, 270.85, 271.45, 272.05, 272.65, 273.2, 273.7, 274.15, 274.65, 275.1, 275.6, 276.1, 276.65, 277.2, 277.9, 278.7, 279.55, 280.45, 281.4, 282.45, 283.65, 285.15, 287.45, 290.4, 294.85, 306.9], "hz": 2100, "to": 3600, "gain": 0.16, "why": "balance reels turn"}
+ ],
+ "risers": [
+  {"to": 142, "dur": 22, "gain": 0.22},
+  {"to": 220, "dur": 14, "gain": 0.25}
+ ],
+ "duck": [142, 220]
+}

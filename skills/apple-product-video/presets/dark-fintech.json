@@ -1,0 +1,34 @@
+{
+  "id": "dark-fintech",
+  "name": "Dark Fintech & Metal Hardware (IntentlyBiz V3 Style)",
+  "bpmRange": [100, 120],
+  "recommendedBpm": 118,
+  "mood": "effortless-kinetic",
+  "plates": {
+    "primaryDark": "#000000",
+    "editorialLight": "#FFFFFF",
+    "lightRowSurface": "#F2F3F5"
+  },
+  "ink": {
+    "onDark": "#FFFFFF",
+    "onLight": "#0A0B0E",
+    "mutedAlpha": 0.52
+  },
+  "accent": {
+    "primary": "#FF5A1F",
+    "highlight": "#FF8642"
+  },
+  "typography": {
+    "display": "Inter",
+    "displayWeight": 400,
+    "mono": "JetBrains Mono",
+    "tracking": "-0.035em"
+  },
+  "signatureMotifs": [
+    "3D luminous crisp-edge orange spheres on #000000",
+    "Full-bleed pure white editorial UI (#F2F3F5 rows + NOW hairline + blinking orange caret)",
+    "1px dark AI/command pill with 300% macro camera push onto circular submit button",
+    "Blender PBR 3D orbiting brushed titanium card on pure #000000 with warm chamfer rim light"
+  ],
+  "openverseQuery": "deep house loop"
+}

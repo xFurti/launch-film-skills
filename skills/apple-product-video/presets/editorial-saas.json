@@ -1,0 +1,34 @@
+{
+  "id": "editorial-saas",
+  "name": "Editorial Alabaster SaaS & AI Workspace",
+  "bpmRange": [92, 108],
+  "recommendedBpm": 98,
+  "mood": "effortless",
+  "plates": {
+    "primaryLight": "#FAFAF9",
+    "contrastDark": "#09090B",
+    "cardSurface": "#F2F3F5"
+  },
+  "ink": {
+    "onLight": "#09090B",
+    "onDark": "#FAFAFA",
+    "mutedAlpha": 0.5
+  },
+  "accent": {
+    "primary": "#10B981",
+    "highlight": "#34D399"
+  },
+  "typography": {
+    "display": "Inter",
+    "displayWeight": 400,
+    "mono": "JetBrains Mono",
+    "tracking": "-0.03em"
+  },
+  "signatureMotifs": [
+    "Baseline-masked word-by-word light-weight (400) kinetic headlines",
+    "Full-bleed editorial UI rows with selective rack-focus blur",
+    "1px dark AI prompt bar + 300% macro push onto tactile submit button",
+    "Smooth tapered curved ribbon morphing into brand mark"
+  ],
+  "openverseQuery": "ambient synth"
+}

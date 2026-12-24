@@ -1,0 +1,8 @@
+{
+  "name": "launch-film-skills",
+  "owner": { "name": "xFurti" },
+  "description": "Skills to make product launch films in code.",
+  "plugins": [
+    { "name": "launch-film-skills", "source": "./", "description": "Direct, build and review product launch films in code: brief, storyboard, stills, motion, sound." }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+ "frames": 288,
+ "beat": 24,
+ "bed_gain": 0.3,
+ "kicks": [0, 2, 3, 5, 6, 8, 9, 11],
+ "bass": [[0, 38, 1.5], [2, 38, 1], [3, 34, 1.7], [5, 34, 0.9], [6, 31, 1.7], [8, 33, 0.9], [9, 38, 2.8]],
+ "plucks": [[0, 69], [0.5, 74], [1, 77], [2, 81], [3, 65], [3.5, 70], [4, 74], [5, 77], [6, 67], [6.5, 74], [7, 79], [8, 81], [9, 74], [9.5, 78], [10, 81], [11, 86]],
+ "cues": [
+  {"f": 6, "file": "pop", "gain": 0.42, "rate": 0.85, "pan": -0.5, "max": 0.3, "why": "salary lands"},
+  {"f": 19, "file": "pop", "gain": 0.42, "rate": 1.0, "pan": 0.5, "max": 0.3, "why": "refund lands"},
+  {"f": 32, "file": "pop", "gain": 0.42, "rate": 1.15, "pan": 0, "max": 0.3, "why": "round-ups land"},
+  {"f": 61, "file": "latch", "gain": 0.3, "rate": 1.1, "max": 0.2, "why": "gauge reaches the last line"},
+  {"f": 72, "file": "thud", "gain": 0.6, "rate": 1, "max": 0.4, "why": "cut to the phone"},
+  {"f": 171, "file": "click", "gain": 0.4, "max": 0.15, "why": "lock lights up"},
+  {"f": 176, "file": "latch", "gain": 0.55, "rate": 0.9, "max": 0.3, "why": "lock opens"},
+  {"f": 216, "file": "thud", "gain": 0.8, "rate": 0.75, "max": 0.6, "why": "cut to the unlocked card"},
+  {"f": 274, "file": "pop", "gain": 0.3, "rate": 1.3, "max": 0.3, "why": "money reaches the total"}
+ ],
+ "ticks": [
+  {"frames": [10.1, 10.4, 10.8, 11.2, 11.5, 11.9, 12.2, 12.6, 13.1, 13.5, 14.1, 14.7, 15.5, 16.5, 17.9, 20.2, 23.2, 24.1, 25, 25.9, 27.2, 29.2, 34.1, 37.2, 38.9, 41.4, 58.7], "hz": 2300, "to": 3800, "gain": 0.2, "why": "one per gauge line"},
+  {"frames": [219.0, 220.6, 222.3, 224.1, 226.0, 228.0, 230.2, 232.4, 234.8, 237.4, 240.1, 243.0, 246.0, 249.2, 252.6, 256.2, 260.1, 264.1, 268.4], "hz": 3000, "to": 3600, "gain": 0.15, "why": "money counting up"}
+ ],
+ "risers": [{"to": 216, "dur": 36, "gain": 0.3}],
+ "duck": [72, 216]
+}

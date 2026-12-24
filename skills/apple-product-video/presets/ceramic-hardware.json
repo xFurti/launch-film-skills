@@ -1,0 +1,33 @@
+{
+  "id": "ceramic-hardware",
+  "name": "Ceramic White Industrial Hardware (Apple / Dieter Rams Style)",
+  "bpmRange": [68, 82],
+  "recommendedBpm": 76,
+  "mood": "regal",
+  "plates": {
+    "primaryLight": "#F6F6F7",
+    "macroDark": "#000000"
+  },
+  "ink": {
+    "onLight": "#0D0E11",
+    "onDark": "#FFFFFF",
+    "mutedAlpha": 0.52
+  },
+  "accent": {
+    "primary": "#FF3B1F",
+    "highlight": "#FF6B47"
+  },
+  "typography": {
+    "display": "Inter",
+    "displayWeight": 500,
+    "mono": "JetBrains Mono",
+    "tracking": "-0.042em"
+  },
+  "signatureMotifs": [
+    "Photorealistic gallery white cyclorama hero shot",
+    "100mm macro CNC chamfer & anodized accent ring on pitch black",
+    "Full-bleed luminous accent color-flood hero stat (Apple Watch 24-hour style)",
+    "Breath/silence dip before hero reveal"
+  ],
+  "openverseQuery": "ambient pad"
+}
