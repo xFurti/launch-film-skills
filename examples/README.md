@@ -1,8 +1,22 @@
-# Five films, one invented app
+# The films
 
-Kairo does not exist. The films exist to show five different ways of directing the same kind of product. Pick the one whose shape fits your idea, not the one whose colours you like.
+Kairo and Vano do not exist. The films show six different ways of directing a product, plus the film that presents this repository. Pick the one whose shape fits your idea, not the one whose colours you like.
 
 Each prompt is a starting point for your own product. It is not a transcript of how the example was made: these films took several rounds of feedback, and yours will too.
+
+## Vano
+
+[Play with sound](./vano.mp4) · 9.5 s · [source](../skills/apple-product-video/starter/launch/Vano.tsx)
+
+**Idea:** four calendars slide on top of each other and one hour stays open. That gap is the button, then the booking in everyone's week, then the slot in the logo. In the soundtrack every busy block is a note, and the free hour is the only silence.
+
+**Use this shape when** the product finds something: a time, a match, a bug, a price.
+
+```text
+Use apple-product-video. My product finds [thing] in [messy data].
+Draw the data, let it narrow down until only [thing] is left, and make
+that same shape the button, the result and part of the logo.
+```
 
 ## Rhythm
 
@@ -70,6 +84,18 @@ Use apple-product-video with the type-only model. The three verbs of my
 product are [verb], [verb], [verb]. Each line has to act out its verb.
 ```
 
+## The launch film
+
+[Play with sound](./launch.mp4) · 20 s · [source](./launch-film/LaunchFilm.tsx)
+
+**Idea:** the film shows its own making. One message becomes six drawings, the drawings become stills, the stills move, and there is no music at all until the word "Sound."
+
+```bash
+bash examples/launch-film/setup.sh my-launch-film
+cd my-launch-film && npm install
+npx remotion render src/index.ts LaunchFilm out/launch.mp4
+```
+
 ## Sound
 
 The cue sheets next to the sources (`kairo-*.cues.json`) hold the frame and the reason of every sound. Two ways to turn them into audio, both run from `skills/apple-product-video`:
@@ -79,10 +105,10 @@ python3 scripts/audio/event-sound.py starter/launch/kairo-trace.cues.json starte
 ```
 
 ```bash
-python3 scripts/audio/example-kairo-unlock-sound.py unlock.wav
+python3 scripts/audio/example-vano-sound.py vano.wav
 ```
 
-The first is the quick one, used for the films on this page. The second shows how to write a fuller score by hand, so it sounds different from the Unlock film above.
+The first is the quick one, used for the five Kairo films. The second is the soundtrack of Vano, written by hand with more care. Use it as the pattern for a film you will show.
 
 Then join picture and sound:
 

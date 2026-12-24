@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-apple-product-video — Cinema Studio 3D PBR Renderer (Blender 4.x / 5.x)
+launch-film-skills: Cinema Studio 3D PBR Renderer (Blender 4.x / 5.x)
 Auto-detects NVIDIA RTX OptiX / CUDA / Metal / HIP GPU (falls back cleanly to CPU + OIDN).
 
 Features Apple / Octane-grade lookdev out of the box:

@@ -6,7 +6,7 @@ description: >-
   app promo, feature film, UI motion piece or wants an existing product video to look minimal and expensive.
 ---
 
-# Apple Product Video — brief → board → modules → film
+# Launch film: brief → board → modules → film
 
 The goal is a video of **the user's product** that looks intentional and expensive. It is built from reusable,
 parametric modules (`starter/launch/`) driven by a brand object and the product's own screens — never by copying
@@ -29,6 +29,7 @@ videos come from animating before the stills are good.
 | Worked example: 5.7 s, light plate, button pressed → coins fall into the app → balance runs, sound sheet | [starter/launch/KairoDeposit.tsx](./starter/launch/KairoDeposit.tsx) |
 | Worked example: 6.4 s, one coloured object changes job in every shot and ends as the result, sound sheet | [starter/launch/KairoTrace.tsx](./starter/launch/KairoTrace.tsx) |
 | Worked example: 10 s, the picture is the score: subscriptions play a loop, cancelling one silences it | [starter/launch/KairoRhythm.tsx](./starter/launch/KairoRhythm.tsx) |
+| Worked example: 9.5 s, another product and look: data stacks up, the gap in it becomes button, booking and logo; full soundtrack | [starter/launch/Vano.tsx](./starter/launch/Vano.tsx) |
 | How a good film is directed, shot by shot | [references/reference-archetypes.md](./references/reference-archetypes.md) (start from B3, "Directing sheet") |
 | Easing curves and motion notes | [references/motion-measured.md](./references/motion-measured.md) |
 | Type and UI tokens | [references/typography-ui-system.md](./references/typography-ui-system.md) |
@@ -119,7 +120,7 @@ meaningful hits (tap, confirm, logo land), `volume` 0.15–0.6: audible, always 
 final with `scripts/render-master.sh` (8 sub-frames per frame, so about 8 times slower). 1920×1080 60 fps, around −14 LUFS.
 
 **The sound is judged as much as the picture.** `event-sound.py` is a quick sketch. For a film that will be shown, write a score script on [scripts/audio/soundkit.py](./scripts/audio/soundkit.py) (example:
-[example-kairo-unlock-sound.py](./scripts/audio/example-kairo-unlock-sound.py)). What lifts it: real recordings for physical things (keyboard, mouse), never beeps; one shared room and hall for effects and music; width (sides 3 to 7 dB under the middle in the studied films, dry synths give 11);
+[example-vano-sound.py](./scripts/audio/example-vano-sound.py)). What lifts it: real recordings for physical things (keyboard, mouse), never beeps; one shared room and hall for effects and music; width (sides 3 to 7 dB under the middle in the studied films, dry synths give 11);
 a chord that changes every bar under the same rhythm; notes of the effects taken from the chord; loudness that follows the camera distance; a stop that sounds like a stop (`tape_stop`); the last hit as the only full, resolved chord. Check sync per cue: a recording can carry a late or double attack.
 
 **A film led by a voice:** record or generate the voice first and time every shot from its real words, never the reverse. Use the user's recording, or a voice they have the

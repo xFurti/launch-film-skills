@@ -58,7 +58,7 @@ const TX = [
   { n: "Blue Bottle Coffee", s: "Today · Food & drink", a: -4.8, c: "#6B4E3D" },
   { n: "Salary · Northwind", s: "Yesterday · Income", a: 6420, c: "#2E5E4E" },
   { n: "Marco Rossi", s: "Sep 12 · Transfer", a: -120, c: "#3D4A6B" },
-  { n: "Apple One", s: "Sep 11 · Subscriptions", a: -32.95, c: "#444" },
+  { n: "Cloud Plus", s: "Sep 11 · Subscriptions", a: -32.95, c: "#444" },
 ];
 
 /** Home: balance, chart, actions, recent activity. */

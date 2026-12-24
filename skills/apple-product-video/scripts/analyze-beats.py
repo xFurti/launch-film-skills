@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-apple-product-video — Zero-Dependency Audio Beat & Onset Detector
+launch-film-skills: Zero-Dependency Audio Beat & Onset Detector
 Analyzes a WAV audio track's low-frequency energy envelope (kick/bass onsets),
 estimates exact BPM, locates precise beat timestamps, and emits a Remotion TypeScript
 beat grid so every whip, press, and drop locks to the real audio track.

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-apple-product-video — Studio Audio Engine v2 (Openverse Jamendo + Freesound)
+launch-film-skills: Studio Audio Engine v2 (Openverse Jamendo + Freesound)
 Fixes the #1 amateur AI-video audio flaw (looped 4-second clips that start, stop, and fade out):
   - Filters for real full-length studio tracks (--source jamendo --min-duration 35)
   - Auto-Groove Slice Finder (--auto-groove): scans RMS continuity across the full track,

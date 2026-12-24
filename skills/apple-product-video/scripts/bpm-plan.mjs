@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * apple-product-video — BPM Timeline & Adaptive Rhythm Planner
+ * launch-film-skills: BPM Timeline & Adaptive Rhythm Planner
  * Computes exact musical beat/bar frame boundaries, overlap frames, and a ready-to-paste TS grid.
  *
  * Usage:
@@ -56,7 +56,7 @@ const shots = actNames.map((name, idx) => {
   };
 });
 
-console.log(`\n=== Apple Product Video — BPM Rhythm Plan ===`);
+console.log(`\n=== launch-film-skills: tempo plan ===`);
 console.log(`BPM:            ${bpm} BPM → ${tier.label}`);
 console.log(`FPS:            ${fps} fps`);
 console.log(`Beat / Bar:     ${framesPerBeat.toFixed(2)} f/beat | ${framesPerBar.toFixed(2)} f/bar`);

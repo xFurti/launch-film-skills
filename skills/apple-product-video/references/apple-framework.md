@@ -1,4 +1,4 @@
-# The Apple Product Video Framework (Deep Studio Breakdown)
+# Story and brand principles
 
 Distilled from both articles **and all 13 attached video breakdowns** by `@leomeethewoo` (`@IntentlyBiz`), analyzing real Apple launch films (*iPhone, Apple Watch, AirPods, Creator Studio*) and studio fintech product reels (*Infinity AI, Cero, TrustWallet/fomo-style trading apps*).
 

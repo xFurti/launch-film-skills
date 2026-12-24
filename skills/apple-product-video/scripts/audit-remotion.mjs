@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * apple-product-video — Automated Remotion / Web-Motion Code Auditor
- * Zero-dependency static analyzer checking codebases against the Apple Product Video Framework.
+ * launch-film-skills: Automated Remotion / Web-Motion Code Auditor
+ * Zero-dependency static analyzer checking codebases against the rules of this skill.
  *
  * Usage:
  *   node scripts/audit-remotion.mjs <path-to-src-or-file> [--json]
@@ -237,7 +237,7 @@ try {
   if (jsonMode) {
     console.log(JSON.stringify(report, null, 2));
   } else {
-    console.log(`\n=== Apple Product Video Code Audit ===`);
+    console.log(`\n=== launch-film-skills: code audit ===`);
     console.log(`Target:   ${report.target} (${report.filesScanned} file${report.filesScanned === 1 ? "" : "s"})`);
     console.log(`Score:    ${report.score} / ${report.maxScore}`);
     console.log(`Verdict:  ${report.verdict}`);

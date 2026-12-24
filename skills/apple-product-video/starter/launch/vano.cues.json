@@ -1,0 +1,8 @@
+{"frames": 570, 
+ "T": {"rows": 45, "every": 15, "scan": 120, "scanLen": 90, "stack": 210, "found": 255, "press": 330, "reopen": 390, "mark": 465, "name": 486, "tag": 504, "frames": 570}, 
+ "gap": [15, 16], 
+ "people": [
+  {"name": "Ana", "busy": [[9, 10.5, "Standup"], [13, 15, "Client call"]]}, 
+  {"name": "Marco", "busy": [[10, 12, "Design review"], [16, 17.5, "1:1"]]}, 
+  {"name": "Priya", "busy": [[9.5, 11, "Interview"], [12, 13, "Gym"], [16.5, 18, "School run"]]}, 
+  {"name": "Tom", "busy": [[11.5, 13.5, "Lunch"], [14, 15, "Bank"], [16, 17, "Demo"]]}]}

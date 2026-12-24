@@ -7,7 +7,7 @@ description: >-
   like Apple" an existing product video, animation code, or launch deck.
 ---
 
-# Apple Video Audit (Expensive-Look QA & Subtraction Pass)
+# Film audit: what looks cheap, and what to cut
 
 Diagnose why a product video feels amateur, noisy, or "AI-generated", score it objectively out of **18 points**, and deliver a ruthless **Subtraction Pass** plus concrete rewrites or code patches.
 

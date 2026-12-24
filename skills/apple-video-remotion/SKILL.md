@@ -8,7 +8,7 @@ description: >-
   static-still verification.
 ---
 
-# Apple Video Remotion (Code-First Motion Engineering)
+# Motion code for product films
 
 Translate minimal luxury product direction into deterministic, render-ready code—banning robotic linear easing, toy bounces, visual noise, and off-beat cuts.
 

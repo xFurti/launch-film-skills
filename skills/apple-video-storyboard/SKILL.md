@@ -7,7 +7,7 @@ description: >-
   minimalist sound design plan for a product launch or demo video.
 ---
 
-# Apple Video Storyboard (Design-First Pre-Production)
+# Storyboard before animation
 
 Build the entire visual, rhythmic, and sonic blueprint **before anyone animates a single frame**. Great product videos start as great static design—never motion tricks.
 

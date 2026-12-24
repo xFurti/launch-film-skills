@@ -1,4 +1,4 @@
-"""Sound bench for short product films: instruments, foley, space, mix. Import it from a small score script per film (example: example-kairo-unlock-sound.py).
+"""Sound bench for short product films: instruments, foley, space, mix. Import it from a small score script per film (example: example-vano-sound.py).
 
 Times are film frames (60 per second). Everything goes to a named bus with its own room / hall sends, so effects and music share one space.
   k = Kit(frames, sfx_folder)

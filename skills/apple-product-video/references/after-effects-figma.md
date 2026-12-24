@@ -1,6 +1,6 @@
 # Figma & After Effects Studio Production Spec
 
-Use this companion guide when directing or executing the Apple Product Video Framework in **Figma + After Effects** (or Rive / Motion / Premiere), matching the exact studio workflow shown in `@leomeethewoo`'s `@IntentlyBiz` breakdowns (`main_04` & `main_05`).
+Use this companion guide when directing or executing a launch film in **Figma + After Effects** (or Rive / Motion / Premiere), matching the exact studio workflow shown in `@leomeethewoo`'s `@IntentlyBiz` breakdowns (`main_04` & `main_05`).
 
 ---
 

@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="./examples/rhythm.mp4"><img src="./assets/rhythm.webp" alt="Kairo film: subscriptions drawn as music clips that play in a loop, until the forgotten one is cancelled" width="880"></a>
+  <a href="./examples/launch.mp4"><img src="./assets/launch.webp" alt="A message becomes six drawings, then stills, then a moving film with sound, then the launch-film-skills logo" width="880"></a>
 </p>
 
-<p align="center"><sub>Previews are silent. <b><a href="./examples/rhythm.mp4">Play this one with sound</a></b>: each subscription is an instrument, and cancelling one removes it from the music.</sub></p>
+<p align="center"><sub>This film was made with these skills. <b><a href="./examples/launch.mp4">Play it with sound</a></b>: the music only starts when the agent gets to it.</sub></p>
 
 ## Install
 
@@ -35,10 +35,11 @@ The agent stops for your approval after the brief, the storyboard and the still 
 
 ## Films made with it
 
-Kairo is an invented finance app. All five films below are in the repository as source, and you can change the brand and render them again.
+Vano and Kairo are invented apps. Every film is in the repository as source, so you can change it and render it again. Click one to play it with sound.
 
 | | |
 |:---:|:---:|
+| <a href="./examples/vano.mp4"><img src="./assets/vano.webp" alt="Four calendars overlap until one free hour is left, which becomes the logo" width="430"></a><br>**Vano** · the gap is the button, then the logo | <a href="./examples/rhythm.mp4"><img src="./assets/rhythm.webp" alt="Subscriptions drawn as music clips, until the forgotten one is cancelled" width="430"></a><br>**Rhythm** · cancel a subscription, lose its instrument |
 | <a href="./examples/deposit.mp4"><img src="./assets/deposit.webp" alt="An Add money button is pressed and coins fall into the app" width="430"></a><br>**Deposit** · one button, one consequence | <a href="./examples/unlock.mp4"><img src="./assets/unlock.webp" alt="A savings gauge fills up and unlocks a card" width="430"></a><br>**Unlock** · a goal is reached, a card opens |
 | <a href="./examples/trace.mp4"><img src="./assets/trace.webp" alt="An orange button becomes a ball, a brush stroke and then a spending chart" width="430"></a><br>**Trace** · one shape changes job in every shot | <a href="./examples/words.mp4"><img src="./assets/words.webp" alt="Lines of type act out the verbs they say" width="430"></a><br>**Words** · type only, each line does what it says |
 
@@ -104,7 +105,7 @@ This renders the picture. The sound is a separate step, described in [examples](
 
 The method started from two articles by [Leo (@leomeethewoo)](https://x.com/leomeethewoo): [Make your product videos look expensive](https://x.com/leomeethewoo/status/2103529310208606701) and [How Apple makes their product videos look expensive](https://x.com/leomeethewoo/status/2098032450731720823).
 
-Recorded sounds are CC0 from Freesound, [listed one by one](./skills/apple-product-video/starter/project/public/sfx/CREDITS.md). The font is [Inter](https://rsms.me/inter/), under the SIL Open Font License.
+Recorded sounds are CC0 from Freesound, [listed one by one](./skills/apple-product-video/starter/project/public/sfx/CREDITS.md). The fonts are [Inter](https://rsms.me/inter/) and, in the launch film, [JetBrains Mono](https://www.jetbrains.com/lp/mono/), under the SIL Open Font License.
 
 This is an independent project. It is not affiliated with or endorsed by Apple; "Apple" in the skill names describes a style of film.
 
