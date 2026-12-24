@@ -110,7 +110,7 @@ class Kit:
         A = k.stem(fx).mean(1); B = sum(k.stem(b) for b in against).mean(1); n = int(.08 * SR); fr = np.fft.rfftfreq(n, 1 / SR); bad = []
         for f, why in cues:
             i = int(f / 60 * SR); P, Q = (np.abs(np.fft.rfft(x[i:i + n] * np.hanning(n))) ** 2 for x in (A, B)); tot = P.sum() + Q.sum()
-            best = max(10 * np.log10((P[s].sum() + 1e-12) / (Q[s].sum() + 1e-12)) for c in (125, 250, 500, 1000, 2000, 4000, 8000) for s in [(fr >= c / 1.41) & (fr < c * 1.41)] if P[s].sum() > tot * 2e-4) if P.sum() > 1e-9 else -99
+            best = max((10 * np.log10((P[s].sum() + 1e-12) / (Q[s].sum() + 1e-12)) for c in (125, 250, 500, 1000, 2000, 4000, 8000) for s in [(fr >= c / 1.41) & (fr < c * 1.41)] if P[s].sum() > tot * 2e-4), default=-99) if P.sum() > 1e-9 else -99
             if best < need: bad.append(f"  frame {f:g}: {why} ({best:+.0f} dB)")
         print("BURIED cues:\n" + "\n".join(bad) if bad else f"all {len(cues)} cues can be heard over the music")
     def write(k, path, gains=None, lufs=-14., end=.35):

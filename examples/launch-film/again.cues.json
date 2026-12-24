@@ -1,0 +1,4 @@
+{ "frames": 1464,
+  "T": { "freeze": 108, "type": 128, "each": 5, "again": 176, "enter": 222, "dot": 256, "drop": 276, "fall": 300, "flash": 720, "black": 780, "nocam": 798, "nofoot": 840, "macro": 888, "wall": 900, "just": 978, "fold": 1080, "pen": 1108, "lift": 1202, "name": 1206, "cmd": 1230, "turn": 1344 },
+  "falls": [["trace", 300], ["deposit", 390], ["unlock", 480], ["words", 540], ["rhythm", 600], ["vano", 660]],
+  "flash": [["deposit", 228], ["unlock", 218], ["rhythm", 214], ["words", 328]] }

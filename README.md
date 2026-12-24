@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="./examples/launch.mp4"><img src="./assets/launch.webp" alt="A message becomes six drawings, then stills, then a moving film with sound, then the launch-film-skills logo" width="880"></a>
+  <a href="./examples/launch.mp4"><img src="./assets/launch.webp" alt="A cheap launch video is judged, swallowed by a red cursor, and the camera falls through six films into a wall of code, until the cursor writes the lf logo" width="880"></a>
 </p>
 
 <p align="center"><sub>No camera, no stock footage, no video generator. This film was made with these skills. <b><a href="./examples/launch.mp4">Watch it with sound.</a></b></sub></p>

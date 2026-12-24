@@ -84,16 +84,20 @@ Use launch-film with the type-only model. The three verbs of my
 product are [verb], [verb], [verb]. Each line has to act out its verb.
 ```
 
-## The launch film
+## The launch film: "Again."
 
-[Play with sound](./launch.mp4) · 20 s · [source](./launch-film/LaunchFilm.tsx)
+[Play with sound](./launch.mp4) · 24 s · [source](./launch-film/Again.tsx) · [soundtrack](./launch-film/again-sound.py)
 
-**Idea:** the film shows its own making. One message becomes six drawings, the drawings become stills, the stills move, and there is no music at all until the word "Sound."
+**Idea:** the first video is the one everybody has seen, and it is judged on screen: "Cheap. Again." The text cursor swallows it, falls through six real films, and ends as the pen that writes the logo.
+
+**Steal this:** give one small object a job in every scene. Here the red cursor judges, swallows, falls, writes and then waits for you. Each film opens inside an object of the one before: a chart point, a button, a card, a full stop, a clip.
+
+The wall of code is not decoration. Every film on it is painted through its own source.
 
 ```bash
 bash examples/launch-film/setup.sh my-launch-film
 cd my-launch-film && npm install
-npx remotion render src/index.ts LaunchFilm out/launch.mp4
+npx remotion render src/index.ts Again out/launch.mp4
 ```
 
 ## Sound
