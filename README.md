@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg">
+    <img src="./assets/logo.svg" alt="lf, written in one stroke, with a red dot" width="112">
+  </picture>
+</p>
+
 <h1 align="center">launch-film-skills</h1>
 
 <p align="center">
