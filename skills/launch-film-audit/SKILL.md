@@ -1,5 +1,5 @@
 ---
-name: apple-video-audit
+name: launch-film-audit
 description: >-
   Audit, score, and refactor an existing product video, storyboard, script, or
   Remotion/web-motion codebase so it looks minimal, intentional, and expensive.
@@ -12,7 +12,7 @@ description: >-
 Diagnose why a product video feels amateur, noisy, or "AI-generated", score it objectively out of **18 points**, and deliver a ruthless **Subtraction Pass** plus concrete rewrites or code patches.
 
 ## Optional Companion References & Automated Linter
-This skill works 100% standalone. If the sibling core skill `apple-product-video` is also installed, run `node ../apple-product-video/scripts/audit-remotion.mjs <src-dir>` first to get an automated line-by-line violation report before your manual creative review.
+This skill works 100% standalone. If the sibling core skill `launch-film` is also installed, run `node ../launch-film/scripts/audit-remotion.mjs <src-dir>` first to get an automated line-by-line violation report before your manual creative review.
 
 ---
 
@@ -22,7 +22,7 @@ This skill works 100% standalone. If the sibling core skill `apple-product-video
 - **If auditing code (Remotion / React / CSS)**: Read the composition, styling, easing curves, transition timing, and `<Audio>` layers. Look immediately for `Easing.linear`, low-damping bouncy springs (`damping < 18`), multi-color glow gradients, crowded multi-panel shots, uniform shot durations, and SFX spam.
 - **If auditing a storyboard, script, or rendered video/frames**: Inspect each scene's static frame clarity, negative space, copy density, contrast discipline, transition flow, BPM energy fit, and sound clutter.
 
-If there is a render, also run `python3 ../apple-product-video/scripts/forensics/motion-check.py <film.mp4>` and list, for each
+If there is a render, also run `python3 ../launch-film/scripts/forensics/motion-check.py <film.mp4>` and list, for each
 scene change, which object survives it. Few survivors or over 25 % still frames is the main finding, whatever the score says.
 
 ### Step 2 — Score Against the 5 Pillars (18-Point Scorecard)

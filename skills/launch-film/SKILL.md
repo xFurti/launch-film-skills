@@ -1,7 +1,7 @@
 ---
-name: apple-product-video
+name: launch-film
 description: >-
-  Plan, storyboard, build (Remotion) and review a premium, Apple-keynote-style launch video for the user's own
+  Plan, storyboard, build (Remotion) and review a premium, keynote-style launch video for the user's own
   product: app/SaaS UI demos, fintech, dev tools, hardware. Use when the user asks for a product launch video,
   app promo, feature film, UI motion piece or wants an existing product video to look minimal and expensive.
 ---
@@ -33,7 +33,7 @@ videos come from animating before the stills are good.
 | How a good film is directed, shot by shot | [references/reference-archetypes.md](./references/reference-archetypes.md) (start from B3, "Directing sheet") |
 | Easing curves and motion notes | [references/motion-measured.md](./references/motion-measured.md) |
 | Type and UI tokens | [references/typography-ui-system.md](./references/typography-ui-system.md) |
-| Story / brand principles | [references/apple-framework.md](./references/apple-framework.md) |
+| Story / brand principles | [references/story-and-brand.md](./references/story-and-brand.md) |
 | 3D moments in Blender, only where the storyboard gives a reason: objects, letters, phone, logo | [scripts/blender/studio_kit.py](./scripts/blender/studio_kit.py), example [studio-example.py](./scripts/blender/studio-example.py), guide [references/blender-3d-lookdev.md](./references/blender-3d-lookdev.md) (also for hardware) |
 | Final QA | [references/review-checklist.md](./references/review-checklist.md) |
 | Audio tools | [scripts/](./scripts/) (`bpm-plan.mjs`, `analyze-beats.py`, `fetch-openverse-audio.py`, `generate-audio-kit.py`, `audio/event-sound.py`) |

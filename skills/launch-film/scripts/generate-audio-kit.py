@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 launch-film-skills: Studio Foley & UI Sound-Design Kit v2 (Zero Dependencies)
-Synthesizes 10 tactile, cinema-grade, -3 dB peak-normalized Apple-style SFX WAVs
+Synthesizes 10 tactile, cinema-grade, -3 dB peak-normalized SFX WAVs
 (48kHz, stereo, rich physical transients + stereo micro-reverb — zero cheap 8-bit beeps)
 plus optional offline fallback ambient music beds.
 

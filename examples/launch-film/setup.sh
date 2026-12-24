@@ -2,7 +2,7 @@
 # A Remotion project with the launch film in it. Usage: bash examples/launch-film/setup.sh <new folder>
 set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"; dest="${1:?usage: setup.sh <new folder>}"
-bash "$here/../../skills/apple-product-video/scripts/new-project.sh" "$dest" >/dev/null
+bash "$here/../../skills/launch-film/scripts/new-project.sh" "$dest" >/dev/null
 mkdir -p "$dest/src/film" "$dest/public/films"
 cp "$here"/{LaunchFilm.tsx,launch.cues.json,wave.json} "$dest/src/film/"
 cp "$here"/fonts/* "$dest/public/fonts/"

@@ -98,7 +98,7 @@ Never substitute a single static 3D PNG scaled with CSS `transform: scale()` for
 
 ```bash
 # Example: Render native 1080p60 RTX OptiX sequence and encode master clip
-blender -b -P skills/apple-product-video/scripts/blender/legacy-hero-render.py -- \
+blender -b -P skills/launch-film/scripts/blender/legacy-hero-render.py -- \
   --model titanium-card --out ./frames --frames 192 --fps 60 --width 1920 --height 1080 --samples 40
 ffmpeg -y -framerate 60 -i ./frames/frame_%04d.png -c:v libx264 -pix_fmt yuv420p -crf 14 ./public/hero-3d.mp4
 ```

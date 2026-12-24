@@ -1,7 +1,7 @@
 ---
-name: apple-video-remotion
+name: launch-film-motion
 description: >-
-  Engineer Apple-style product videos in code using Remotion, React, CSS, GSAP,
+  Engineer keynote-style product videos in code using Remotion, React, CSS, GSAP,
   or Web Animations. Use when the user asks to code, scaffold, animate, or render
   a high-craft product launch video, UI motion showcase, or programmatic MP4 with
   strict brand tokens, eased overlapping transitions, BPM-locked timing, and
@@ -13,7 +13,7 @@ description: >-
 Translate minimal luxury product direction into deterministic, render-ready code—banning robotic linear easing, toy bounces, visual noise, and off-beat cuts.
 
 ## Optional Companion References & Scripts
-This skill works 100% standalone. If the sibling core skill `apple-product-video` is also installed alongside it, start with `bash ../apple-product-video/scripts/new-project.sh <folder>` or copy `../apple-product-video/starter/launch/`, plan beat grids with `node ../apple-product-video/scripts/bpm-plan.mjs`, synthesize placeholder BPM beds/SFX with `python3 ../apple-product-video/scripts/generate-audio-kit.py`, and lint your code with `node ../apple-product-video/scripts/audit-remotion.mjs`.
+This skill works 100% standalone. If the sibling core skill `launch-film` is also installed alongside it, start with `bash ../launch-film/scripts/new-project.sh <folder>` or copy `../launch-film/starter/launch/`, plan beat grids with `node ../launch-film/scripts/bpm-plan.mjs`, synthesize placeholder BPM beds/SFX with `python3 ../launch-film/scripts/generate-audio-kit.py`, and lint your code with `node ../launch-film/scripts/audit-remotion.mjs`.
 
 ---
 
@@ -27,7 +27,7 @@ This skill works 100% standalone. If the sibling core skill `apple-product-video
 ### 1. Create `brandTokens.ts` & Real Studio Speed-Graph Curves
 - Enforce the **3-color ceiling** (quiet dark/light neutral plates + neutral ink opacity steps + **1 unapologetically vivid brand accent** — no timid 1px pastel lines, no rainbow multi-glows) and **max 2 typefaces**.
 - **Use only the measured curves** (from Leo's AE speed graphs, `main_05`): `soft [0.34,0,0.66,1]`, `whip [1,0,0,1]`,
-  `accelerate [0.99,0,0.67,1]`, `settle [0.04,0,0,1]` — shipped as `../apple-product-video/starter/launch/motion.ts`
+  `accelerate [0.99,0,0.67,1]`, `settle [0.04,0,0,1]` — shipped as `../launch-film/starter/launch/motion.ts`
   (`prog`, `tween`, `tweenVelocity`). Arrivals `settle`, exits `accelerate`, travel/re-frames `whip`, drifts `soft`.
   Springs only for physical props, critically damped (`damping >= 24`).
 

@@ -1,7 +1,7 @@
 ---
-name: apple-video-storyboard
+name: launch-film-storyboard
 description: >-
-  Run design-first pre-production for an Apple-style product video before opening
+  Run design-first pre-production for a keynote-style product video before opening
   Figma, After Effects, or Remotion. Use when the user asks for a creative brief,
   Brand System Lock, frame-by-frame storyboard, shot list, BPM music brief, or
   minimalist sound design plan for a product launch or demo video.
@@ -12,7 +12,7 @@ description: >-
 Build the entire visual, rhythmic, and sonic blueprint **before anyone animates a single frame**. Great product videos start as great static design—never motion tricks.
 
 ## Optional Companion References
-This skill works 100% standalone. If the sibling core skill `apple-product-video` is also installed in the same project, you may additionally read `../apple-product-video/references/apple-framework.md`, `../apple-product-video/references/after-effects-figma.md`, and run `node ../apple-product-video/scripts/bpm-plan.mjs` to compute exact frame tables.
+This skill works 100% standalone. If the sibling core skill `launch-film` is also installed in the same project, you may additionally read `../launch-film/references/story-and-brand.md`, `../launch-film/references/after-effects-figma.md`, and run `node ../launch-film/scripts/bpm-plan.mjs` to compute exact frame tables.
 
 ---
 

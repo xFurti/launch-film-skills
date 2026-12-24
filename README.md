@@ -20,7 +20,7 @@ npx skills add xFurti/launch-film-skills
 Open your project and say:
 
 ```text
-Use apple-product-video to make a 12-second launch film for this app.
+Use launch-film to make a 12-second launch film for this app.
 Show me the storyboard first.
 ```
 
@@ -67,10 +67,10 @@ These are what the agent is held to. They work for humans too.
 
 | Skill | Job |
 |---|---|
-| [`apple-product-video`](./skills/apple-product-video/SKILL.md) | The whole crew: from brief to final render |
-| [`apple-video-storyboard`](./skills/apple-video-storyboard/SKILL.md) | The storyboard artist: brand rules, shots, rhythm, sound brief |
-| [`apple-video-remotion`](./skills/apple-video-remotion/SKILL.md) | The animator: motion code for shots you already have |
-| [`apple-video-audit`](./skills/apple-video-audit/SKILL.md) | The honest editor: finds what looks cheap and cuts it |
+| [`launch-film`](./skills/launch-film/SKILL.md) | The whole crew: from brief to final render |
+| [`launch-film-storyboard`](./skills/launch-film-storyboard/SKILL.md) | The storyboard artist: brand rules, shots, rhythm, sound brief |
+| [`launch-film-motion`](./skills/launch-film-motion/SKILL.md) | The animator: motion code for shots you already have |
+| [`launch-film-audit`](./skills/launch-film-audit/SKILL.md) | The honest editor: finds what looks cheap and cuts it |
 
 The first one contains the modules, scripts and sounds. The other three work alone, and use those tools when it is installed too.
 
@@ -79,28 +79,28 @@ The first one contains the modules, scripts and sounds. The other three work alo
 You need Node.js. From a clone of this repository:
 
 ```bash
-bash skills/apple-product-video/scripts/new-project.sh my-film
+bash skills/launch-film/scripts/new-project.sh my-film
 cd my-film && npm install
 npx remotion render src/index.ts KairoTrace out/trace.mp4
 ```
 
 This renders the picture. The sound is a separate step, described in [examples](./examples/README.md#sound).
 
-`npx remotion studio src/index.ts` opens the editor. To use your own brand, start from [`brand.ts`](./skills/apple-product-video/starter/launch/brand.ts) and the [module guide](./skills/apple-product-video/starter/launch/README.md).
+`npx remotion studio src/index.ts` opens the editor. To use your own brand, start from [`brand.ts`](./skills/launch-film/starter/launch/brand.ts) and the [module guide](./skills/launch-film/starter/launch/README.md).
 
 <details>
 <summary><b>What else is in the box</b></summary>
 
 | Tool | What it does | Needs |
 |---|---|---|
-| [`starter/launch`](./skills/apple-product-video/starter/launch/README.md) | Remotion modules: phone, cards, counters, type moves, cameras, end logos | Node.js |
-| [`audio/soundkit.py`](./skills/apple-product-video/scripts/audio/soundkit.py) | Instruments, recorded effects, room and mix for a film's own soundtrack | Python, numpy, scipy, ffmpeg |
-| [`audio/event-sound.py`](./skills/apple-product-video/scripts/audio/event-sound.py) | Quick soundtrack from a cue sheet | Python, numpy, scipy |
-| [`forensics/motion-check.py`](./skills/apple-product-video/scripts/forensics/motion-check.py) | Finds frozen stretches in a rendered film | Python, numpy, ffmpeg |
-| [`audit-remotion.mjs`](./skills/apple-product-video/scripts/audit-remotion.mjs) | Finds linear easing, toy bounces and too many colours in the code | Node.js |
-| [`bpm-plan.mjs`](./skills/apple-product-video/scripts/bpm-plan.mjs) | Turns a tempo and a length into a frame grid | Node.js |
-| [`blender/studio_kit.py`](./skills/apple-product-video/scripts/blender/studio_kit.py) | Soft studio 3D for the few shots that need it | Blender |
-| [`render-master.sh`](./skills/apple-product-video/scripts/render-master.sh) | Final render with real motion blur, about 8 times slower | Node.js, ffmpeg |
+| [`starter/launch`](./skills/launch-film/starter/launch/README.md) | Remotion modules: phone, cards, counters, type moves, cameras, end logos | Node.js |
+| [`audio/soundkit.py`](./skills/launch-film/scripts/audio/soundkit.py) | Instruments, recorded effects, room and mix for a film's own soundtrack | Python, numpy, scipy, ffmpeg |
+| [`audio/event-sound.py`](./skills/launch-film/scripts/audio/event-sound.py) | Quick soundtrack from a cue sheet | Python, numpy, scipy |
+| [`forensics/motion-check.py`](./skills/launch-film/scripts/forensics/motion-check.py) | Finds frozen stretches in a rendered film | Python, numpy, ffmpeg |
+| [`audit-remotion.mjs`](./skills/launch-film/scripts/audit-remotion.mjs) | Finds linear easing, toy bounces and too many colours in the code | Node.js |
+| [`bpm-plan.mjs`](./skills/launch-film/scripts/bpm-plan.mjs) | Turns a tempo and a length into a frame grid | Node.js |
+| [`blender/studio_kit.py`](./skills/launch-film/scripts/blender/studio_kit.py) | Soft studio 3D for the few shots that need it | Blender |
+| [`render-master.sh`](./skills/launch-film/scripts/render-master.sh) | Final render with real motion blur, about 8 times slower | Node.js, ffmpeg |
 
 </details>
 
@@ -118,8 +118,8 @@ Open an issue with the film, the prompt and what you had to fix by hand. The fix
 
 The method started from two articles by [Leo (@leomeethewoo)](https://x.com/leomeethewoo): [Make your product videos look expensive](https://x.com/leomeethewoo/status/2103529310208606701) and [How Apple makes their product videos look expensive](https://x.com/leomeethewoo/status/2098032450731720823).
 
-Recorded sounds are CC0 from Freesound, [listed one by one](./skills/apple-product-video/starter/project/public/sfx/CREDITS.md). The fonts are [Inter](https://rsms.me/inter/) and, in the launch film, [JetBrains Mono](https://www.jetbrains.com/lp/mono/), under the SIL Open Font License.
+Recorded sounds are CC0 from Freesound, [listed one by one](./skills/launch-film/starter/project/public/sfx/CREDITS.md). The fonts are [Inter](https://rsms.me/inter/) and, in the launch film, [JetBrains Mono](https://www.jetbrains.com/lp/mono/), under the SIL Open Font License.
 
-This is an independent project. It is not affiliated with or endorsed by Apple; "Apple" in the skill names describes a style of film.
+This is an independent project. It is not affiliated with or endorsed by Apple.
 
 [MIT](./LICENSE) · [Contributing](./CONTRIBUTING.md)
